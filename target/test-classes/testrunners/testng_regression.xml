@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite >
+
+<suite name="Test Automation Regression suite" thread-count = "1" parallel = "tests" verbose="3">
+
+
+	<test name="OrangeHRM -- Login Page Test">
+		<classes>
+			<class name="com.qa.orangehrm.tests.LoginPageTest"/>
+		</classes>
+	</test>
+	
+		<test name="OrangeHRM -- Dashboard Page Test">
+		<classes>
+			<class name="com.qa.orangehrm.tests.DashboardPageTest"/>
+		</classes>
+	</test>
+
+</suite>
